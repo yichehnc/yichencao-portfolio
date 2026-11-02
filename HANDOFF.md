@@ -91,6 +91,23 @@ They use `externalUrl`, so the existing card renderer opens each old-portfolio p
 | `memory.md` | Persistent product/design preferences |
 | `CLAUDE.md` | Older Framer project context; relevant only for Framer canvas work |
 
+## Project storytelling reference
+
+User-supplied reference: [OpenTable Design — How to create effective design portfolios and presentations](https://www.opentable.design/article/how-to-create-effective-product-design-portfolios-and-presentations).
+
+Apply this narrative structure when writing or revising project stories:
+
+1. Context and ownership: role, responsibilities, collaborators, timing and duration.
+2. Problem: intended users, their needs and the business goal.
+3. Evidence: research insights that informed the work.
+4. Decisions: connect insights to choices, alternatives, iterations and constraints.
+5. Final experience: readable screens and prototypes with concise explanatory captions.
+6. Outcomes: supported results, launch learnings and reflection.
+
+Pair process artifacts with explanations of why the design changed. Prioritise a few strong, relevant case studies over equally detailed treatment of every project. Keep presentation decks distinct from website case studies.
+
+Project-specific application: MLAI Chat currently has a visual showcase; build the decision narrative around it as evidence becomes available. Do not invent research, ownership, shipped status or metrics to fill missing sections. Preserve the established quiet visual hierarchy and progressive disclosure.
+
 ## Known follow-ups
 
 - Framer canvas work, if resumed, needs manual tablet/phone breakpoint overrides described in `CLAUDE.md`; never delete breakpoints.
