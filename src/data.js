@@ -3,7 +3,7 @@ window.PORTFOLIO_PROJECTS = [
     slug: "mlai-chat",
     title: "MLAI Chat",
     cardTitle: "MLAI Chat",
-    cardImage: "assets/mlai/chat-mobile-thumbnail.png",
+    cardImage: "assets/mlai/chat-mobile-thumbnail-hires.png",
     heroImage: "assets/mlai/chat-mobile-home.png",
     heroImageAlt: "MLAI Chat mobile home with community activities and bottom navigation",
     accent: "mlai-chat",
