@@ -1,0 +1,10 @@
+{
+  "name": "yichencao-portfolio",
+  "private": true,
+  "scripts": {
+    "seo": "node scripts/generate-seo.cjs",
+    "check": "node --check src/main.js && node --check src/data.js && node scripts/check-seo.cjs",
+    "audit": "lhci autorun"
+  },
+  "devDependencies": { "@lhci/cli": "0.16.1" }
+}

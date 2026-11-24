@@ -121,7 +121,7 @@
               .map(
                 (tool) => `
                   <div class="skill-chip" title="${tool.name}">
-                    <img class="skill-icon" src="${tool.icon}" alt="${tool.name}" loading="lazy" />
+                    <img class="skill-icon" src="${assetUrl(tool.icon)}" alt="${tool.name}" loading="lazy" />
                   </div>
                 `
               )
@@ -550,7 +550,7 @@
     return `
       <div class="interactive-grid-bg" aria-hidden="true"></div>
       <header class="site-header" id="top" tabindex="-1">
-        <a class="brand" href="${homeHref()}" aria-label="Yichen Cao home">
+        <a class="brand" href="${homeHref()}">
           <span>Yichen Cao</span>
           <small>Product Designer · ANZ PR · Open to relo</small>
         </a>
@@ -759,7 +759,7 @@
                 </div>
               `
               : `
-                <a href="${projectHref(project)}" aria-label="Open ${project.title}" ${
+                <a href="${projectHref(project)}" ${
                   project.externalUrl && !project.internalPage ? 'target="_blank" rel="noreferrer"' : ""
                 }>
                   ${
@@ -846,13 +846,13 @@
           <div class="hero-copy">
             <div class="hero-greeting">
               <p class="hello">Hello! I'm Yichen.</p>
-              <img class="hero-portrait" src="${assetUrl("assets/illustrations/yichen-collared-portrait.png")}" width="1254" height="1254" alt="" aria-hidden="true" decoding="async" draggable="false" />
+              <img class="hero-portrait" src="${assetUrl("assets/illustrations/yichen-collared-portrait.webp")}" width="1254" height="1254" alt="" aria-hidden="true" decoding="async" draggable="false" />
             </div>
             <h1><button class="hero-word" type="button" data-character="coding" title="Meet my AI coding side">AI-native</button> <button class="hero-word" type="button" data-character="sketching" title="Meet my product design side">product</button> designer, crafting UX design with good taste, function, and <span class="hero-handwritten">human in the loop</span></h1>
             <div class="hero-connect-row">
               <img class="landing-doodle hero-whiteboard-doodle" src="${assetUrl("assets/illustrations/yichen-ux-flow.webp")}" width="448" height="448" alt="" aria-hidden="true" decoding="async" draggable="false" />
               <a class="primary-link" href="${profile.links.find((link) => link.label === "LinkedIn").url}" target="_blank" rel="noreferrer">Let's Connect</a>
-              <img class="landing-doodle coding-doodle" src="${assetUrl("assets/illustrations/yichen-ai-coding-readable.png")}" width="448" height="448" alt="" aria-hidden="true" decoding="async" draggable="false" />
+              <img class="landing-doodle coding-doodle" src="${assetUrl("assets/illustrations/yichen-ai-coding-readable.webp")}" width="448" height="448" alt="" aria-hidden="true" decoding="async" draggable="false" />
             </div>
             ${renderToolCarousel()}
           </div>

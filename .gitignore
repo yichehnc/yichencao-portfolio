@@ -1,3 +1,7 @@
 .claude/
 
 .vercel
+node_modules/
+.lighthouseci/
+output/
+tmp/

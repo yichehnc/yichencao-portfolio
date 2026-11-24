@@ -3,8 +3,8 @@ window.PORTFOLIO_PROJECTS = [
     slug: "mlai-chat",
     title: "MLAI Chat",
     cardTitle: "MLAI Chat",
-    cardImage: "assets/mlai/chat-mobile-thumbnail-hires.png",
-    heroImage: "assets/mlai/chat-mobile-home.png",
+    cardImage: "assets/mlai/chat-mobile-thumbnail-hires.webp",
+    heroImage: "assets/mlai/chat-mobile-home.webp",
     heroImageAlt: "MLAI Chat mobile home with community activities and bottom navigation",
     accent: "mlai-chat",
     date: "2026",
@@ -33,7 +33,7 @@ window.PORTFOLIO_PROJECTS = [
         title: "Community, within reach.",
         body: "<p>The mobile home brings community activities together, with direct access to chats, Startup Pulse, volunteering and startup tools through the bottom navigation.</p>",
         gallery: [
-          { src: "assets/mlai/chat-mobile-home.png", alt: "MLAI Chat mobile home with welcome panel, volunteering, meeting rooms and bottom navigation", caption: "Mobile · Community home" },
+          { src: "assets/mlai/chat-mobile-home.webp", alt: "MLAI Chat mobile home with welcome panel, volunteering, meeting rooms and bottom navigation", caption: "Mobile · Community home" },
         ],
       },
       {
@@ -42,7 +42,7 @@ window.PORTFOLIO_PROJECTS = [
         title: "See the whole experience in motion.",
         body: "<p>Watch the full mobile prototype recording. Play, pause or expand the walkthrough to explore the interface at your own pace.</p>",
         video: "assets/mlai/chat-mobile-walkthrough-clean.mp4",
-        poster: "assets/mlai/chat-mobile-home.png",
+        poster: "assets/mlai/chat-mobile-home.webp",
       },
       {
         variant: "web-preview",
@@ -50,11 +50,11 @@ window.PORTFOLIO_PROJECTS = [
         title: "From a first draft to a shared update.",
         body: "<p>The web experience gives founders room to browse community updates, choose a drafting approach, tell their story and decide who can see it.</p>",
         gallery: [
-          { src: "assets/mlai/chat-web-pulse.png", alt: "Startup Pulse web view with community navigation and founder update cards", caption: "01 · Explore community updates" },
-          { src: "assets/mlai/chat-web-create-update.png", alt: "Create update web view with options to use a personal AI tool or MLAI AI", caption: "02 · Choose how to draft" },
-          { src: "assets/mlai/chat-web-write-update.png", alt: "Founder update form with prompts for company description, summary, highlights and challenges", caption: "03 · Tell the story in your own words" },
-          { src: "assets/mlai/chat-web-sharing.png", alt: "Update visibility options for public, community or private sharing", caption: "04 · Choose the audience" },
-          { src: "assets/mlai/chat-web-guidance.png", alt: "Writing guidance followed by Save draft and Save and review actions", caption: "05 · Review before sharing" },
+          { src: "assets/mlai/chat-web-pulse.webp", alt: "Startup Pulse web view with community navigation and founder update cards", caption: "01 · Explore community updates" },
+          { src: "assets/mlai/chat-web-create-update.webp", alt: "Create update web view with options to use a personal AI tool or MLAI AI", caption: "02 · Choose how to draft" },
+          { src: "assets/mlai/chat-web-write-update.webp", alt: "Founder update form with prompts for company description, summary, highlights and challenges", caption: "03 · Tell the story in your own words" },
+          { src: "assets/mlai/chat-web-sharing.webp", alt: "Update visibility options for public, community or private sharing", caption: "04 · Choose the audience" },
+          { src: "assets/mlai/chat-web-guidance.webp", alt: "Writing guidance followed by Save draft and Save and review actions", caption: "05 · Review before sharing" },
         ],
       },
     ],
@@ -63,8 +63,8 @@ window.PORTFOLIO_PROJECTS = [
     slug: "mlai-founder-tools",
     title: "MLAI Founder Tools - Vibe Raising",
     cardTitle: "MLAI Founder Tools",
-    cardImage: "assets/mlai/founder-tools-thumbnail.png",
-    heroImage: "assets/mlai/founder-tools-thumbnail.png",
+    cardImage: "assets/mlai/founder-tools-thumbnail.webp",
+    heroImage: "assets/mlai/founder-tools-thumbnail.webp",
     heroImageAlt: "MLAI Founder Tools website introducing monthly founder updates and investor networking",
     date: "2026",
     roles: "Product Design Engineer",
@@ -104,12 +104,12 @@ window.PORTFOLIO_PROJECTS = [
           "<p>I researched how other platforms introduce startups, make progress visible and collect founder updates. Six references helped me look at the experience from three angles.</p><h3>1. Help people understand the business</h3><p><a class=\"text-link\" href=\"https://www.birchal.com/investors\" target=\"_blank\" rel=\"noreferrer\">Birchal</a> informed how I thought about introducing a startup. My saved directory reference also shows a useful pattern: a short description, clear categories and an obvious next step. <a class=\"text-link\" href=\"https://triplebubble.com/\" target=\"_blank\" rel=\"noreferrer\">Triple Bubble</a> was a reference for message content and small interactions.</p><p><strong>For MLAI:</strong> make the company understandable before asking someone to interpret its numbers. Keep the introduction and the next action clear.</p><h3>2. Show signals behind the story</h3><p><a class=\"text-link\" href=\"https://trustmrr.com/faq\" target=\"_blank\" rel=\"noreferrer\">TrustMRR</a> inspired connecting Stripe and bringing real revenue data into update content. My Crunchbase reference shows company context alongside growth and heat trends. <a class=\"text-link\" href=\"https://launchvic.org/faqs/\" target=\"_blank\" rel=\"noreferrer\">LaunchVic’s Dealroom-powered database</a> added an ecosystem perspective: making startups visible and tracking their development.</p><p><strong>For MLAI:</strong> explore how connected data and founder-written context can work together to communicate startup health. Revenue, growth and market interest are different signals; their source and meaning need to be clear.</p><h3>3. Make progress easy to report</h3><p>In my research, Startmate’s founder reporting form was another reference: founders fill in how their startup is doing. It brought the focus back to the reporting task itself—what to ask, how much effort it takes and what makes an update useful.</p><p><strong>For MLAI:</strong> give founders a clear structure for sharing progress without turning every update into a long form. Customer testing then challenged the automation idea: some founders preferred manual input and wanted more clarity about data access.</p><p><strong>The design direction:</strong> a clear company story, meaningful progress signals and a manageable reporting habit—with the founder in control of what gets shared.</p>",
         gallery: [
           {
-            "src": "assets/mlai/research-birchal-directory.png",
+            "src": "assets/mlai/research-birchal-directory.webp",
             "alt": "Birchal partner directory with category filters, short descriptions, service tags and Learn more links.",
             "caption": "Birchal · Directory structure, concise introductions and clear next steps. Research capture, April 2026."
           },
           {
-            "src": "assets/mlai/research-crunchbase-profile.png",
+            "src": "assets/mlai/research-crunchbase-profile.webp",
             "alt": "Crunchbase profile for Granola showing company context, growth and heat scores, and trends over time.",
             "caption": "Crunchbase · Company context alongside growth and market-interest signals. Research capture, April 2026."
           }
@@ -126,12 +126,12 @@ window.PORTFOLIO_PROJECTS = [
               "I interviewed founders and tested the onboarding and update workflow. One session exposed two connected barriers: too many empty fields for a pre-seed company, and reluctance to connect business accounts without understanding data access. That participant preferred manual input and suggested speaking through prompts instead of completing a long form.",
             evidence: [
               {
-                src: "assets/mlai/workflow-user-interview.png",
+                src: "assets/mlai/workflow-user-interview.webp",
                 alt: "User interview script with highlighted research prompt",
                 caption: "User interview",
               },
               {
-                src: "assets/mlai/workflow-granola-transcript.png",
+                src: "assets/mlai/workflow-granola-transcript.webp",
                 alt: "Granola transcript summarising user friction points and product insights",
                 caption: "Granola transcript",
               },
@@ -143,12 +143,12 @@ window.PORTFOLIO_PROJECTS = [
               "I grouped the research around time, uncertainty about content, finding relevant investors and building trust. The testing board translated these themes into priorities: clearer wording, guidance around metrics, visibility over distribution and less demanding onboarding. Voice input and stage-specific fields emerged as directions to explore, rather than assumptions to build around.",
             evidence: [
               {
-                src: "assets/mlai/workflow-affinity-mapping.png",
+                src: "assets/mlai/workflow-affinity-mapping.webp",
                 alt: "Affinity mapping board with grouped user testing notes and V2 user flow feedback",
                 caption: "Affinity mapping",
               },
               {
-                src: "assets/mlai/workflow-founder-affinity-map.png",
+                src: "assets/mlai/workflow-founder-affinity-map.webp",
                 alt: "Founder interview affinity map grouped by challenges, motivations, desired features, and concerns",
                 caption: "Affinity map",
               },
@@ -166,7 +166,7 @@ window.PORTFOLIO_PROJECTS = [
               "The context set the goal: build a repeatable communication habit before fundraising. Market references brought together startup introductions, connected data and messaging. Customer research challenged the assumption that more automation was always better: founders also needed clarity and control. I used sketches, a journey map and high-fidelity iterations to align the workflow with stakeholders before moving into build.",
             evidence: [
               {
-                src: "assets/mlai/workflow-user-journey-map.png",
+                src: "assets/mlai/workflow-user-journey-map.webp",
                 alt: "MLAI Vibe Raising user journey map from landing page to publish",
                 caption: "User journey map",
               },
@@ -178,7 +178,7 @@ window.PORTFOLIO_PROJECTS = [
               "I used AI-assisted development to refine the founder and investor experience and shipped the MLAI page introducing Vibe Raising. Implementation work also documented update audience visibility, connecting the research concern about control to a concrete product requirement.",
             evidence: [
               {
-                src: "assets/mlai/workflow-linear-ticket.png",
+                src: "assets/mlai/workflow-linear-ticket.webp",
                 alt: "Linear ticket documenting backend handling for update audience visibility",
                 caption: "Linear ticket",
               },
@@ -199,7 +199,7 @@ window.PORTFOLIO_PROJECTS = [
     slug: "carevo",
     title: "CareVo",
     cardTitle: "CareVo",
-    cardImage: "assets/carevo/about-thumbnail.png",
+    cardImage: "assets/carevo/about-thumbnail.webp",
     roles: "Product Builder, UX/UI Designer",
     client: "CareVo · Sydney HealthTech startup",
     category: "UX/UI · Accessibility · Contract",
@@ -210,7 +210,7 @@ window.PORTFOLIO_PROJECTS = [
     actionUrl: "https://carevo.com.au",
     actionLabel: "Visit CareVo",
     accent: "carevo",
-    brandImage: "assets/carevo/landing-page.png",
+    brandImage: "assets/carevo/landing-page.webp",
     brandImageAlt: "CareVo’s landing page, with its blue wordmark, NDIS and aged-care provider search, and a support worker with a client.",
     heroImage: "assets/carevo/connection-flow.svg",
     heroImageAlt: "CareVo product overview: share your care needs, explore suitable providers, and choose who to connect with.",
@@ -245,8 +245,8 @@ window.PORTFOLIO_PROJECTS = [
         title: "The details behind the design.",
         body: "<p>The carevo-a11y README connects design choices to implementation and evidence. Its contrast audit reports a 5.93:1 ratio for white text on the revised primary colour, and 4.76:1 for the revised component borders. Selection states also remain distinguishable in greyscale.</p><p>The widget includes keyboard focus management, Escape to close, accessible control names and read-aloud through the browser. Mobile uses a compact panel; larger screens use a drawer.</p><p><a class=\"text-link\" href=\"https://gitlab.com/yichehnc/carevo-a11y/-/blob/main/README.md\" target=\"_blank\" rel=\"noreferrer\">Read the implementation & accessibility notes ↗</a></p>",
         gallery: [
-          { src: "assets/carevo/readme-overview.png", alt: "CareVo accessibility README showing the CSS, JavaScript and SVG deliverables and opt-in scope.", caption: "01 / README — scope, integration assets and visitor choice." },
-          { src: "assets/carevo/readme-contrast.png", alt: "README before-and-after comparison of the CareVo vision-impairment page, with contrast and selection-state improvements explained below.", caption: "02 / README — before-and-after evidence for Contrast +." },
+          { src: "assets/carevo/readme-overview.webp", alt: "CareVo accessibility README showing the CSS, JavaScript and SVG deliverables and opt-in scope.", caption: "01 / README — scope, integration assets and visitor choice." },
+          { src: "assets/carevo/readme-contrast.webp", alt: "README before-and-after comparison of the CareVo vision-impairment page, with contrast and selection-state improvements explained below.", caption: "02 / README — before-and-after evidence for Contrast +." },
         ],
       },
       {
@@ -270,8 +270,8 @@ window.PORTFOLIO_PROJECTS = [
     actionLabel: "Try the prototype",
     repoUrl: "https://github.com/yichehnc/plottiq-site-compare",
     accent: "compact",
-    image: "assets/projects/plottiq.png",
-    heroImage: "assets/projects/plottiq.png",
+    image: "assets/projects/plottiq.webp",
+    heroImage: "assets/projects/plottiq.webp",
     heroImageAlt: "Plott iQ prototype showing three development sites, rule scores and an AI pre-assessment action.",
     cardBio: "Compare development sites with rule-based calculations and AI-assisted assessment.",
     summary: "A site-comparison prototype with illustrative feasibility checks, risk flags and an interactive site-plan test fit.",
@@ -425,8 +425,8 @@ window.PORTFOLIO_PROJECTS = [
     internalPage: true,
     repoUrl: "https://github.com/yichehnc/Plantasia",
     accent: "compact",
-    image: "assets/projects/plantasia.png",
-    heroImage: "assets/projects/plantasia.png",
+    image: "assets/projects/plantasia.webp",
+    heroImage: "assets/projects/plantasia.webp",
     heroImageAlt: "Plantasia’s cover-inspired landing page with the reminder Water the Plants.",
     cardBio: "A plant-care archive for watering, growth notes and a little everyday attention.",
     summary: "A mobile-first plant-care journal with status filters, watering cues, photos and locally saved updates.",
@@ -704,7 +704,7 @@ window.PORTFOLIO_TOOLS = [
   { name: "GitHub", icon: "https://cdn.simpleicons.org/github/111111" },
   { name: "Slack", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/slack/slack-original.svg" },
   { name: "Blender", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/blender/blender-original.svg" },
-  { name: "Procreate", icon: "https://upload.wikimedia.org/wikipedia/commons/0/03/Procreate_logo.png" },
+  { name: "Procreate", icon: "assets/tools/procreate.png" },
   { name: "Python", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" },
 ];
 
