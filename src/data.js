@@ -1,6 +1,13 @@
+window.MLAI_COMMUNITY_METRICS = [
+  { value: "8,000+", label: "Active Slack users" },
+  { value: "50+", label: "Events a year" },
+  { value: "12K", label: "Newsletter subscribers" },
+];
+
 window.PORTFOLIO_PROJECTS = [
   {
     slug: "mlai-chat",
+    communityMetrics: window.MLAI_COMMUNITY_METRICS,
     title: "MLAI Chat",
     cardTitle: "MLAI Chat",
     cardImage: "assets/mlai/chat-mobile-thumbnail-hires.webp",
@@ -61,6 +68,7 @@ window.PORTFOLIO_PROJECTS = [
   },
   {
     slug: "mlai-founder-tools",
+    communityMetrics: window.MLAI_COMMUNITY_METRICS,
     title: "MLAI Founder Tools - Vibe Raising",
     cardTitle: "MLAI Founder Tools",
     cardImage: "assets/mlai/founder-tools-thumbnail.webp",
@@ -611,6 +619,7 @@ window.PORTFOLIO_STATS = {
   beats: [
     { type: "count", value: 80, suffix: "+", caption: "customer adoption, scaled from 0" },
     { type: "count", value: 200, suffix: "+", caption: "updates shipped" },
+    { type: "community", label: "The MLAI community", metrics: window.MLAI_COMMUNITY_METRICS },
     { type: "list", label: "Design", items: ["Product growth strategy", "In-app campaign", "Payment plan"] },
     { type: "headline", text: "Built an AI-native pipeline" },
   ],

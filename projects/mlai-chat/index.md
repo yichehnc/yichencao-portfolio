@@ -4,6 +4,12 @@ MLAI Chat: design systems and responsive product design by Yichen Cao.
 
 A reusable design system as Startup Pulse evolves into MLAI Chat.
 
+## The MLAI community
+
+- 8,000+ Active Slack users
+- 50+ Events a year
+- 12K Newsletter subscribers
+
 ## A consistent experience across screens.
 
 As Startup Pulse moved into MLAI Chat, I built a reusable design system and adapted the experience for web, tablet and mobile.

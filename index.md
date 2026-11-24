@@ -4,6 +4,12 @@ Portfolio of Yichen Cao, a product designer working across UX, UI, research, and
 
 
 
+## The MLAI community
+
+- 8,000+ Active Slack users
+- 50+ Events a year
+- 12K Newsletter subscribers
+
 ## MLAI Chat
 
 A reusable design system as Startup Pulse evolves into MLAI Chat.

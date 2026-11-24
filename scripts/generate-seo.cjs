@@ -41,13 +41,16 @@ for (const file of pages) {
   ].join('\n    ');
   html = html.replace(/\s*<!-- SEO:start -->[\s\S]*?<!-- SEO:end -->/, '');
   html = html.replace('</head>', `<!-- SEO:start -->\n    ${meta}\n    <!-- SEO:end -->\n  </head>`);
-  html = html.replace(/(src\/(?:data|main)\.js)\?v=[^"\s]+/g, '$1?v=seo-media1');
+  html = html.replace(/(src\/(?:data|main)\.js)\?v=[^"\s]+/g, '$1?v=mlai-community1');
+  html = html.replace(/(src\/styles\.css)\?v=[^"\s]+/g, '$1?v=mlai-community1');
   html = html.replace(/<script src=/g, '<script defer src=');
   fs.writeFileSync(file, html);
   if (!file.startsWith('Case-study') && !missing) {
     canonicalPages.push({ route, title, description });
     const story = project ? (project.sections || []).map(s => [s.title ? `## ${s.title}` : '', s.body || s.text || '', ...(s.paragraphs || [])].filter(x => typeof x === 'string' && x).map(plain).join('\n\n')).join('\n\n') : route === '/resume/' ? window.PORTFOLIO_PROFILE.summary : route === '/background/' ? window.PORTFOLIO_BACKGROUND.map(s => `## ${s.title}\n\n${s.period}\n\n${s.body}\n\n${(s.highlights || []).map(h => `- ${h}`).join('\n')}`).join('\n\n') : projects.map(p => `## ${p.title}\n\n${p.summary}`).join('\n\n');
-    fs.writeFileSync(path.join(path.dirname(file), 'index.md'), `# ${title}\n\n${description}\n\n${project?.summary || ''}\n\n${story}\n\n[View portfolio](${url})\n`);
+    const metrics = project?.communityMetrics || (route === '/' ? window.MLAI_COMMUNITY_METRICS : null);
+    const community = metrics ? `## The MLAI community\n\n${metrics.map(m => `- ${m.value} ${m.label}`).join('\n')}\n\n` : '';
+    fs.writeFileSync(path.join(path.dirname(file), 'index.md'), `# ${title}\n\n${description}\n\n${project?.summary || ''}\n\n${community}${story}\n\n[View portfolio](${url})\n`);
   }
 }
 fs.writeFileSync('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${origin}/sitemap.xml\n`);

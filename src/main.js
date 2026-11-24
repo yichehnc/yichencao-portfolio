@@ -222,7 +222,9 @@
       .join("");
     const beats = stats.beats
       .map((beat) =>
-        beat.type === "headline"
+        beat.type === "community"
+          ? `<div class="stat-beat"><p class="stat-label">${beat.label}</p>${renderCommunityMetrics(beat.metrics)}</div>`
+          : beat.type === "headline"
           ? `<div class="stat-beat"><h2 class="stat-headline">${beat.text}</h2></div>`
           : beat.type === "list"
           ? `<div class="stat-beat"><p class="stat-label">${beat.label}</p><ul class="stat-list">${beat.items.map((item) => `<li>${item}</li>`).join("")}</ul></div>`
@@ -239,6 +241,10 @@
     `;
   }
 
+  function renderCommunityMetrics(metrics) {
+    return `<dl class="community-metrics">${metrics.map(item => `<div><dt>${item.label}</dt><dd>${item.value}</dd></div>`).join("")}</dl>`;
+  }
+
   function attachStats() {
     const section = document.querySelector(".stat-section");
     if (!section) return;
@@ -248,6 +254,7 @@
     const stage = section.querySelector(".stat-stage");
     const items = Array.from(section.querySelectorAll(".stat-item"));
     const beatEls = Array.from(section.querySelectorAll(".stat-beat"));
+    const collage = section.querySelector(".stat-collage");
     const mobile = window.matchMedia("(max-width: 679px)");
     const clamp = (value, min = 0, max = 1) => Math.min(max, Math.max(min, value));
     const seg = (p, a, b) => clamp((p - a) / (b - a));
@@ -255,12 +262,11 @@
     const easeInOut = (t) => (t < 0.5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2);
     const speeds = [-1, 1, -0.6, 0.8, -0.9, 0.7];
     // in / out windows (0-1 of the pinned scroll) for each beat
-    const timeline = [
-      { in: [0, 0.04], out: [0.24, 0.32] },
-      { in: [0.26, 0.33], out: [0.50, 0.58] },
-      { in: [0.52, 0.59], out: [0.76, 0.84] },
-      { in: [0.78, 0.85], out: null },
-    ];
+    const step = 0.78 / Math.max(1, beatEls.length - 1);
+    const timeline = beatEls.map((_, index) => ({
+      in: [index * step, index * step + 0.07],
+      out: index === beatEls.length - 1 ? null : [(index + 1) * step - 0.02, (index + 1) * step + 0.06],
+    }));
 
     section.classList.add("is-live");
     let width = 0;
@@ -302,6 +308,7 @@
         const enter = index === 0 ? 1 : easeOut(seg(d, plan.in[0], plan.in[1]));
         const exit = plan.out ? easeInOut(seg(d, plan.out[0], plan.out[1])) : 0;
         const alpha = enter * (1 - exit);
+        if (stats.beats[index].type === "community") collage.style.opacity = (1 - alpha).toFixed(3);
         beat.style.opacity = alpha.toFixed(3);
         beat.style.visibility = alpha < 0.01 ? "hidden" : "visible";
         beat.style.transform = `translate3d(0, ${((1 - enter) * 40 - exit * 40).toFixed(2)}%, 0)`;
@@ -1287,6 +1294,7 @@
               </section>`
             : ""
         }
+        ${project.communityMetrics ? `<section class="case-community" aria-label="MLAI community"><h2>The MLAI community.</h2>${renderCommunityMetrics(project.communityMetrics)}</section>` : ""}
         <div class="case-sections">
           ${project.sections
             .map(

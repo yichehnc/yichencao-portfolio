@@ -1872,6 +1872,27 @@ dd {
   color: var(--case-navy);
 }
 
+.case-community {
+  padding-block: clamp(32px, 5vw, 64px);
+  border-block: 1px solid var(--line);
+}
+.case-community h2 { margin: 0 0 32px; font-size: clamp(24px, 3vw, 36px); font-weight: 560; }
+.community-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(20px, 4vw, 64px);
+  margin: 0;
+}
+.community-metrics > div { display: flex; flex-direction: column; gap: 12px; }
+.community-metrics dt { color: var(--soft-ink); font-size: clamp(14px, 1.5vw, 18px); font-weight: 400; text-transform: none; letter-spacing: normal; }
+.community-metrics dd { order: -1; margin: 0; font-size: clamp(36px, 6vw, 80px); font-weight: 560; line-height: 1; letter-spacing: -0.04em; font-variant-numeric: tabular-nums; }
+.stat-beat .community-metrics { max-width: 960px; }
+@media (max-width: 679px) {
+  .community-metrics { grid-template-columns: 1fr; gap: 24px; }
+  .community-metrics > div { gap: 6px; }
+  .stat-beat .community-metrics dd { font-size: 48px; }
+}
+
 .case-sections {
   display: grid;
   gap: 64px;

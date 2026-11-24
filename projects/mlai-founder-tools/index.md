@@ -4,6 +4,12 @@ MLAI Founder Tools case study by Yichen Cao.
 
 A founder-facing update tool that helps early-stage teams build investor trust before they raise.
 
+## The MLAI community
+
+- 8,000+ Active Slack users
+- 50+ Events a year
+- 12K Newsletter subscribers
+
 ## Build the relationship before the raise.
 
 MLAI Founder Tools helps early-stage founders share progress with investors before a formal raise. The starting idea was a monthly update: a repeatable way to communicate momentum and build a relationship over time.
