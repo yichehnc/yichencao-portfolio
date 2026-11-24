@@ -41,8 +41,8 @@ for (const file of pages) {
   ].join('\n    ');
   html = html.replace(/\s*<!-- SEO:start -->[\s\S]*?<!-- SEO:end -->/, '');
   html = html.replace('</head>', `<!-- SEO:start -->\n    ${meta}\n    <!-- SEO:end -->\n  </head>`);
-  html = html.replace(/(src\/(?:data|main)\.js)\?v=[^"\s]+/g, '$1?v=mlai-community1');
-  html = html.replace(/(src\/styles\.css)\?v=[^"\s]+/g, '$1?v=mlai-community1');
+  html = html.replace(/(src\/(?:data|main)\.js)\?v=[^"\s]+/g, '$1?v=mlai-pipeline1');
+  html = html.replace(/(src\/styles\.css)\?v=[^"\s]+/g, '$1?v=mlai-pipeline1');
   html = html.replace(/<script src=/g, '<script defer src=');
   fs.writeFileSync(file, html);
   if (!file.startsWith('Case-study') && !missing) {

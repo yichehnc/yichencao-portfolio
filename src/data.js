@@ -619,9 +619,8 @@ window.PORTFOLIO_STATS = {
   beats: [
     { type: "count", value: 80, suffix: "+", caption: "customer adoption, scaled from 0" },
     { type: "count", value: 200, suffix: "+", caption: "updates shipped" },
-    { type: "community", label: "The MLAI community", metrics: window.MLAI_COMMUNITY_METRICS },
     { type: "list", label: "Design", items: ["Product growth strategy", "In-app campaign", "Payment plan"] },
-    { type: "headline", text: "Built an AI-native pipeline" },
+    { type: "community", text: "Built an AI-native pipeline", label: "For the MLAI community", metrics: window.MLAI_COMMUNITY_METRICS },
   ],
   // A string is a project slug (uses its card image); an object brings its own image.
   // Small tool tiles that overlap the screenshots.

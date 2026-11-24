@@ -223,7 +223,7 @@
     const beats = stats.beats
       .map((beat) =>
         beat.type === "community"
-          ? `<div class="stat-beat"><p class="stat-label">${beat.label}</p>${renderCommunityMetrics(beat.metrics)}</div>`
+          ? `<div class="stat-beat stat-pipeline">${beat.text ? `<h2 class="stat-headline">${beat.text}</h2>` : ""}<p class="stat-label">${beat.label}</p>${renderCommunityMetrics(beat.metrics)}</div>`
           : beat.type === "headline"
           ? `<div class="stat-beat"><h2 class="stat-headline">${beat.text}</h2></div>`
           : beat.type === "list"

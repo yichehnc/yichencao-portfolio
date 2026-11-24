@@ -2876,6 +2876,14 @@ dd {
   letter-spacing: -0.03em;
 }
 
+.stat-pipeline .stat-headline { max-width: 20ch; margin-bottom: 20px; font-size: clamp(34px, 4.5vw, 64px); }
+.stat-pipeline .stat-label { margin-bottom: 28px; font-size: 14px; }
+@media (max-width: 679px) {
+  .stat-pipeline .community-metrics { gap: 18px; }
+  .stat-pipeline .community-metrics dd { font-size: 40px; }
+  .stat-pipeline .stat-label { margin-bottom: 20px; }
+}
+
 .stat-section.is-live {
   height: 320vh;
   height: 320svh;
