@@ -4,6 +4,8 @@ MLAI Chat: design systems and responsive product design by Yichen Cao.
 
 A reusable design system as Startup Pulse evolves into MLAI Chat.
 
+**AI lens:** Founders can draft with their own AI tool or with MLAI AI, then review and choose the audience before anything is shared.
+
 ## The MLAI community
 
 - 8,000+ Active Slack users

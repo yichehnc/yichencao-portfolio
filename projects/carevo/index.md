@@ -4,6 +4,8 @@ UX research and accessibility design for CareVo’s NDIS marketplace. A case stu
 
 UX research and accessibility design for an NDIS marketplace.
 
+**AI lens:** Built with Claude Code and Codex, with automated checks for JavaScript syntax and contrast regressions in the handoff repository.
+
 ## A clearer path to care.
 
 CareVo is a Sydney HealthTech startup and a marketplace connecting Australians with NDIS and aged-care providers. People share the support they need and their location, explore suitable providers, and choose who to connect with. The matching service is free for people seeking care.

@@ -4,6 +4,8 @@ A site-comparison prototype combining rule-based calculations, AI-assisted asses
 
 A site-comparison prototype with illustrative feasibility checks, risk flags and an interactive site-plan test fit.
 
+**AI lens:** Claude API assessment layered on rule-based scoring. AI output is labelled apart from source and calculated data, and every recommendation can be overridden with a reason.
+
 ## Make the trade-offs visible.
 
 Plott iQ is a prototype for comparing three development sites against one strategy. A shared table brings together land area, frontage, planning constraints, indicative yield and margin, so the differences are easier to inspect.

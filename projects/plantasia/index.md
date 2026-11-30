@@ -4,6 +4,8 @@ A mobile-first plant-care archive with watering cues, growth notes and locally s
 
 A mobile-first plant-care journal with status filters, watering cues, photos and locally saved updates.
 
+**AI lens:** A React and TypeScript app vibe-coded with AI coding tools.
+
 ## A little everyday attention.
 
 Plantasia is a plant-care archive inspired by the mood of Mother Earth’s Plantasia. A cover-led introduction opens into a practical collection of plants, with watering cues, status filters and space to record their growth.

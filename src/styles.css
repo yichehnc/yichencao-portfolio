@@ -755,6 +755,69 @@ h2 {
   line-height: 1.35;
 }
 
+.project-card-body .project-card-lens {
+  display: -webkit-box;
+  max-width: 34rem;
+  overflow: hidden;
+  padding-top: 4px;
+  color: var(--muted);
+  font-size: clamp(13px, 0.95vw, 15px);
+  line-height: 1.4;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+
+.project-card-lens strong {
+  margin-right: 6px;
+  color: var(--soft-ink);
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.earlier-work {
+  margin-top: 56px;
+  border-top: 1px solid currentColor;
+  border-color: color-mix(in srgb, var(--muted) 35%, transparent);
+  padding-top: 20px;
+}
+
+.earlier-work summary {
+  cursor: pointer;
+  color: var(--soft-ink);
+  font-size: clamp(16px, 1.3vw, 20px);
+}
+
+.earlier-work summary span {
+  color: var(--muted);
+}
+
+.earlier-work ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 12px 32px;
+  margin: 20px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.earlier-work li a {
+  display: grid;
+  gap: 2px;
+  color: inherit;
+  text-decoration: none;
+}
+
+.earlier-work li a:hover strong,
+.earlier-work li a:focus-visible strong {
+  text-decoration: underline;
+}
+
+.earlier-work li span {
+  color: var(--muted);
+  font-size: 14px;
+}
+
 .is-muted {
   opacity: 0.62;
 }

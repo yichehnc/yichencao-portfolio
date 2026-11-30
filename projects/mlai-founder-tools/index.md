@@ -4,6 +4,8 @@ MLAI Founder Tools case study by Yichen Cao.
 
 A founder-facing update tool that helps early-stage teams build investor trust before they raise.
 
+**AI lens:** Shipped with AI-assisted development in Claude Code and Codex. Founder testing reshaped the automation plan: drafting stays AI-assisted, while founders control data access and who sees each update.
+
 ## The MLAI community
 
 - 8,000+ Active Slack users

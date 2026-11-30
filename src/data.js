@@ -6,68 +6,8 @@ window.MLAI_COMMUNITY_METRICS = [
 
 window.PORTFOLIO_PROJECTS = [
   {
-    slug: "mlai-chat",
-    communityMetrics: window.MLAI_COMMUNITY_METRICS,
-    title: "MLAI Chat",
-    cardTitle: "MLAI Chat",
-    cardImage: "assets/mlai/chat-mobile-thumbnail-hires.webp",
-    heroImage: "assets/mlai/chat-mobile-home.webp",
-    heroImageAlt: "MLAI Chat mobile home with community activities and bottom navigation",
-    accent: "mlai-chat",
-    date: "2026",
-    roles: "Product Design Engineer",
-    client: "MLAI / Stone & Chalk",
-    category: "Product · UX/UI",
-    filters: ["Product", "Startup", "UX", "UI"],
-    aspect: "551 / 680",
-    internalPage: true,
-    summary: "A reusable design system as Startup Pulse evolves into MLAI Chat.",
-    subtitle: "Carrying the Startup Pulse experience into MLAI Chat, with a reusable design system across web, tablet and mobile.",
-    meta: [
-      { label: "Role", value: "Product Design Engineer" },
-      { label: "Organisation", value: "MLAI / Stone & Chalk" },
-      { label: "Focus", value: "Design systems · Responsive product design" },
-    ],
-    sections: [
-      {
-        eyebrow: "01 / Overview",
-        title: "A consistent experience across screens.",
-        body: "<p>As Startup Pulse moved into MLAI Chat, I built a reusable design system and adapted the experience for web, tablet and mobile.</p><p>The work connects product design and front-end implementation within my role at MLAI / Stone &amp; Chalk.</p>",
-      },
-      {
-        variant: "mobile-preview",
-        eyebrow: "02 / Mobile",
-        title: "Community, within reach.",
-        body: "<p>The mobile home brings community activities together, with direct access to chats, Startup Pulse, volunteering and startup tools through the bottom navigation.</p>",
-        gallery: [
-          { src: "assets/mlai/chat-mobile-home.webp", alt: "MLAI Chat mobile home with welcome panel, volunteering, meeting rooms and bottom navigation", caption: "Mobile · Community home" },
-        ],
-      },
-      {
-        variant: "mobile-walkthrough",
-        eyebrow: "03 / Mobile walkthrough",
-        title: "See the whole experience in motion.",
-        body: "<p>Watch the full mobile prototype recording. Play, pause or expand the walkthrough to explore the interface at your own pace.</p>",
-        video: "assets/mlai/chat-mobile-walkthrough-clean.mp4",
-        poster: "assets/mlai/chat-mobile-home.webp",
-      },
-      {
-        variant: "web-preview",
-        eyebrow: "04 / Web",
-        title: "From a first draft to a shared update.",
-        body: "<p>The web experience gives founders room to browse community updates, choose a drafting approach, tell their story and decide who can see it.</p>",
-        gallery: [
-          { src: "assets/mlai/chat-web-pulse.webp", alt: "Startup Pulse web view with community navigation and founder update cards", caption: "01 · Explore community updates" },
-          { src: "assets/mlai/chat-web-create-update.webp", alt: "Create update web view with options to use a personal AI tool or MLAI AI", caption: "02 · Choose how to draft" },
-          { src: "assets/mlai/chat-web-write-update.webp", alt: "Founder update form with prompts for company description, summary, highlights and challenges", caption: "03 · Tell the story in your own words" },
-          { src: "assets/mlai/chat-web-sharing.webp", alt: "Update visibility options for public, community or private sharing", caption: "04 · Choose the audience" },
-          { src: "assets/mlai/chat-web-guidance.webp", alt: "Writing guidance followed by Save draft and Save and review actions", caption: "05 · Review before sharing" },
-        ],
-      },
-    ],
-  },
-  {
     slug: "mlai-founder-tools",
+    aiLens: "Shipped with AI-assisted development in Claude Code and Codex. Founder testing reshaped the automation plan: drafting stays AI-assisted, while founders control data access and who sees each update.",
     communityMetrics: window.MLAI_COMMUNITY_METRICS,
     title: "MLAI Founder Tools - Vibe Raising",
     cardTitle: "MLAI Founder Tools",
@@ -204,7 +144,70 @@ window.PORTFOLIO_PROJECTS = [
     ],
   },
   {
+    slug: "mlai-chat",
+    aiLens: "Founders can draft with their own AI tool or with MLAI AI, then review and choose the audience before anything is shared.",
+    communityMetrics: window.MLAI_COMMUNITY_METRICS,
+    title: "MLAI Chat",
+    cardTitle: "MLAI Chat",
+    cardImage: "assets/mlai/chat-mobile-thumbnail-hires.webp",
+    heroImage: "assets/mlai/chat-mobile-home.webp",
+    heroImageAlt: "MLAI Chat mobile home with community activities and bottom navigation",
+    accent: "mlai-chat",
+    date: "2026",
+    roles: "Product Design Engineer",
+    client: "MLAI / Stone & Chalk",
+    category: "Product · UX/UI",
+    filters: ["Product", "Startup", "UX", "UI"],
+    aspect: "551 / 680",
+    internalPage: true,
+    summary: "A reusable design system as Startup Pulse evolves into MLAI Chat.",
+    subtitle: "Carrying the Startup Pulse experience into MLAI Chat, with a reusable design system across web, tablet and mobile.",
+    meta: [
+      { label: "Role", value: "Product Design Engineer" },
+      { label: "Organisation", value: "MLAI / Stone & Chalk" },
+      { label: "Focus", value: "Design systems · Responsive product design" },
+    ],
+    sections: [
+      {
+        eyebrow: "01 / Overview",
+        title: "A consistent experience across screens.",
+        body: "<p>As Startup Pulse moved into MLAI Chat, I built a reusable design system and adapted the experience for web, tablet and mobile.</p><p>The work connects product design and front-end implementation within my role at MLAI / Stone &amp; Chalk.</p>",
+      },
+      {
+        variant: "mobile-preview",
+        eyebrow: "02 / Mobile",
+        title: "Community, within reach.",
+        body: "<p>The mobile home brings community activities together, with direct access to chats, Startup Pulse, volunteering and startup tools through the bottom navigation.</p>",
+        gallery: [
+          { src: "assets/mlai/chat-mobile-home.webp", alt: "MLAI Chat mobile home with welcome panel, volunteering, meeting rooms and bottom navigation", caption: "Mobile · Community home" },
+        ],
+      },
+      {
+        variant: "mobile-walkthrough",
+        eyebrow: "03 / Mobile walkthrough",
+        title: "See the whole experience in motion.",
+        body: "<p>Watch the full mobile prototype recording. Play, pause or expand the walkthrough to explore the interface at your own pace.</p>",
+        video: "assets/mlai/chat-mobile-walkthrough-clean.mp4",
+        poster: "assets/mlai/chat-mobile-home.webp",
+      },
+      {
+        variant: "web-preview",
+        eyebrow: "04 / Web",
+        title: "From a first draft to a shared update.",
+        body: "<p>The web experience gives founders room to browse community updates, choose a drafting approach, tell their story and decide who can see it.</p>",
+        gallery: [
+          { src: "assets/mlai/chat-web-pulse.webp", alt: "Startup Pulse web view with community navigation and founder update cards", caption: "01 · Explore community updates" },
+          { src: "assets/mlai/chat-web-create-update.webp", alt: "Create update web view with options to use a personal AI tool or MLAI AI", caption: "02 · Choose how to draft" },
+          { src: "assets/mlai/chat-web-write-update.webp", alt: "Founder update form with prompts for company description, summary, highlights and challenges", caption: "03 · Tell the story in your own words" },
+          { src: "assets/mlai/chat-web-sharing.webp", alt: "Update visibility options for public, community or private sharing", caption: "04 · Choose the audience" },
+          { src: "assets/mlai/chat-web-guidance.webp", alt: "Writing guidance followed by Save draft and Save and review actions", caption: "05 · Review before sharing" },
+        ],
+      },
+    ],
+  },
+  {
     slug: "carevo",
+    aiLens: "Built with Claude Code and Codex, with automated checks for JavaScript syntax and contrast regressions in the handoff repository.",
     title: "CareVo",
     cardTitle: "CareVo",
     cardImage: "assets/carevo/about-thumbnail.webp",
@@ -267,6 +270,7 @@ window.PORTFOLIO_PROJECTS = [
   },
   {
     slug: "plottiq-site-compare",
+    aiLens: "Claude API assessment layered on rule-based scoring. AI output is labelled apart from source and calculated data, and every recommendation can be overridden with a reason.",
     title: "Plott iQ: Site Comparison",
     cardTitle: "Plott iQ",
     roles: "Product prototyping",
@@ -297,6 +301,7 @@ window.PORTFOLIO_PROJECTS = [
   },
   {
     slug: "suso",
+    aiLens: "Clinician workflow research for an AI platform connecting Australians with disabilities to care.",
     title: "Support Sorted",
     cardTitle: "Support Sorted",
     date: "2025",
@@ -314,6 +319,7 @@ window.PORTFOLIO_PROJECTS = [
   },
   {
     slug: "kinetic",
+    aiLens: "Vibe-coded end to end with AI coding tools, from data-sharing concept to a deployed prototype.",
     title: "Heidi Health Case Study",
     cardTitle: "Heidi Health Case Study",
     date: "2026",
@@ -330,6 +336,7 @@ window.PORTFOLIO_PROJECTS = [
   },
   {
     slug: "think-less",
+    aiLens: "Vibe-coded with AI coding tools and deployed on Vercel.",
     title: "Think Less",
     cardTitle: "Think Less",
     date: "2026",
@@ -424,6 +431,7 @@ window.PORTFOLIO_PROJECTS = [
   },
   {
     slug: "plantasia",
+    aiLens: "A React and TypeScript app vibe-coded with AI coding tools.",
     title: "Plantasia",
     cardTitle: "Plantasia",
     roles: "Vibe Coding",
@@ -483,6 +491,7 @@ window.PORTFOLIO_PROJECTS = [
   },
   {
     slug: "cloud-mind",
+    aiLens: "An interactive art piece vibe-coded with AI coding tools.",
     secondary: true,
     title: "Cloud Mind",
     cardTitle: "Cloud Mind",
@@ -499,6 +508,7 @@ window.PORTFOLIO_PROJECTS = [
   },
   {
     slug: "speed-of-modernity",
+    archive: true,
     title: "Speed of Modernity",
     cardTitle: "Speed of Modernity",
     date: "2019",
@@ -513,6 +523,7 @@ window.PORTFOLIO_PROJECTS = [
   },
   {
     slug: "the-lived-in-room",
+    archive: true,
     title: "The Lived-in Room",
     cardTitle: "The Lived-in Room",
     date: "2019",
@@ -527,6 +538,7 @@ window.PORTFOLIO_PROJECTS = [
   },
   {
     slug: "ghost-hardware",
+    archive: true,
     title: "Ghost Hardware: DeepBlue",
     cardTitle: "Ghost Hardware: DeepBlue",
     date: "2019",
@@ -541,6 +553,7 @@ window.PORTFOLIO_PROJECTS = [
   },
   {
     slug: "housing-home-content",
+    archive: true,
     title: "Housing, Home and Content(s)",
     cardTitle: "Housing, Home and Content(s)",
     date: "2020",
@@ -555,6 +568,7 @@ window.PORTFOLIO_PROJECTS = [
   },
   {
     slug: "tangling-pavilion",
+    archive: true,
     title: "Tangling Pavilion",
     cardTitle: "Tangling Pavilion",
     date: "2018",
@@ -569,6 +583,7 @@ window.PORTFOLIO_PROJECTS = [
   },
   {
     slug: "blurred-zones",
+    archive: true,
     title: "Blurred Zones",
     cardTitle: "Blurred Zones",
     date: "2018",
@@ -583,6 +598,7 @@ window.PORTFOLIO_PROJECTS = [
   },
   {
     slug: "digital-fabrication",
+    archive: true,
     title: "Digital Fabrication",
     cardTitle: "Digital Fabrication",
     date: "2018",
@@ -597,6 +613,7 @@ window.PORTFOLIO_PROJECTS = [
   },
   {
     slug: "invisible-cities",
+    aiLens: "Vibe-coded with AI coding tools and deployed on Vercel.",
     secondary: true,
     title: "Invisible Cities",
     cardTitle: "Invisible Cities",
@@ -673,7 +690,7 @@ window.PORTFOLIO_TESTIMONIALS = [
 
 window.PORTFOLIO_PROFILE = {
   summary:
-    "Rigorous Product Designer with a multidisciplinary background in UX/UI design, software development, teaching, and research. I work across user interviews, usability testing, AI-assisted prototyping, and front-end implementation to turn ambiguous product problems into clear, shippable experiences.",
+    "AI Product Engineer with a multidisciplinary background in UX/UI design, software development, teaching, and research. I work across user interviews, usability testing, AI-assisted building, and front-end implementation to turn ambiguous product problems into clear, shippable AI-native experiences.",
   skills: [
     {
       label: "Research & Analysis",

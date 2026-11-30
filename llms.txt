@@ -1,13 +1,13 @@
-# Yichen Cao — Product Designer
+# Yichen Cao — AI Product Engineer
 
-> Portfolio of a Melbourne-based product designer working across research, UX/UI and front-end prototypes.
+> Portfolio of a Melbourne-based AI product engineer working across research, UX/UI, front-end and AI-native product builds.
 
 Project descriptions distinguish prototypes and explorations from shipped work.
 
 ## Portfolio pages
 
-- [Yichen Cao - Product Designer](https://www.yichencao.com/index.md): Portfolio of Yichen Cao, a product designer working across UX, UI, research, and front-end prototypes.
-- [About Me - Yichen Cao](https://www.yichencao.com/resume/index.md): Meet Yichen Cao: Melbourne product designer, architecture graduate and hiking enthusiast. A personal story of spaces, software and curiosity.
+- [Yichen Cao - AI Product Engineer](https://www.yichencao.com/index.md): Portfolio of Yichen Cao, an AI product engineer who researches, designs and ships AI-native products, from founder interviews to front-end and Claude API builds.
+- [About Me - Yichen Cao](https://www.yichencao.com/resume/index.md): Meet Yichen Cao: Melbourne AI product engineer, architecture graduate and hiking enthusiast. A personal story of spaces, software and curiosity.
 - [Experience - Yichen Cao](https://www.yichencao.com/background/index.md): Experience timeline for Yichen Cao.
 - [CareVo - Yichen Cao](https://www.yichencao.com/projects/carevo/index.md): UX research and accessibility design for CareVo’s NDIS marketplace. A case study by Yichen Cao, Product Builder and UX/UI Designer.
 - [MLAI Chat - Yichen Cao](https://www.yichencao.com/projects/mlai-chat/index.md): MLAI Chat: design systems and responsive product design by Yichen Cao.

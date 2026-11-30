@@ -559,7 +559,7 @@
       <header class="site-header" id="top" tabindex="-1">
         <a class="brand" href="${homeHref()}">
           <span>Yichen Cao</span>
-          <small>Product Designer · ANZ PR · Open to relo</small>
+          <small>AI Product Engineer · ANZ PR · Open to relo</small>
         </a>
         <nav class="nav" aria-label="Main navigation">
           <a href="${homeHref("#case-studies")}"${!isBackgroundPage && !isResumePage ? ' aria-current="page"' : ""}>Work</a>
@@ -686,8 +686,9 @@
 
   function renderHome() {
     setPageContext("home");
-    const projectItems = [...projects, ...comingSoon.map((item) => ({ ...item, muted: true }))];
-    const projectFilters = ["All", "Product", "Startup", "Case Study", "UX/UI", "Visual", "Vibe Coding", "Motion"];
+    const archiveProjects = projects.filter((project) => project.archive);
+    const projectItems = [...projects.filter((project) => !project.archive), ...comingSoon.map((item) => ({ ...item, muted: true }))];
+    const projectFilters = ["All", "Product", "Startup", "Case Study", "UX/UI", "Vibe Coding"];
     const filterTerms = {
       Product: ["product"],
       Startup: ["startup"],
@@ -703,9 +704,7 @@
       Startup: ["carevo", "plottiq-site-compare", "mlai-founder-tools", "mlai-chat"],
       "Case Study": ["plottiq-site-compare", "rea-redesign", "kinetic"],
       "UX/UI": ["carevo", "mlai-chat", "mlai-founder-tools"],
-      Visual: ["speed-of-modernity", "the-lived-in-room", "ghost-hardware"],
       "Vibe Coding": ["think-less", "plantasia", "invisible-cities"],
-      Motion: ["ghost-hardware", "speed-of-modernity"],
     };
 
     function aspectHeightWeight(aspect) {
@@ -784,6 +783,7 @@
                     <h3>${project.cardTitle}</h3>
                     <p>${project.category}</p>
                     ${project.cardBio ? `<p class="project-card-bio">${project.cardBio}</p>` : ""}
+                    ${project.aiLens ? `<p class="project-card-lens"><strong>AI</strong>${project.aiLens}</p>` : ""}
                   </div>
                 </a>
               `
@@ -855,7 +855,7 @@
               <p class="hello">Hello! I'm Yichen.</p>
               <img class="hero-portrait" src="${assetUrl("assets/illustrations/yichen-collared-portrait.webp")}" width="1254" height="1254" alt="" aria-hidden="true" decoding="async" draggable="false" />
             </div>
-            <h1><button class="hero-word" type="button" data-character="coding" title="Meet my AI coding side">AI-native</button> <button class="hero-word" type="button" data-character="sketching" title="Meet my product design side">product</button> designer, crafting UX design with good taste, function, and <span class="hero-handwritten">human in the loop</span></h1>
+            <h1><button class="hero-word" type="button" data-character="coding" title="Meet my AI coding side">AI-native</button> <button class="hero-word" type="button" data-character="sketching" title="Meet my product design side">product</button> engineer, shipping AI products with good taste, function, and <span class="hero-handwritten">human in the loop</span></h1>
             <div class="hero-connect-row">
               <img class="landing-doodle hero-whiteboard-doodle" src="${assetUrl("assets/illustrations/yichen-ux-flow.webp")}" width="448" height="448" alt="" aria-hidden="true" decoding="async" draggable="false" />
               <a class="primary-link" href="${profile.links.find((link) => link.label === "LinkedIn").url}" target="_blank" rel="noreferrer">Let's Connect</a>
@@ -881,6 +881,16 @@
           </div>
           <div id="primary-projects" class="project-grid" aria-live="polite"></div>
           <button class="project-more-toggle filter-pill" type="button" aria-expanded="false" aria-controls="primary-projects" hidden>Show more works</button>
+          ${archiveProjects.length ? `
+            <details class="earlier-work">
+              <summary>Earlier work <span>· Architecture &amp; visualisation, 2018–2020 (${archiveProjects.length})</span></summary>
+              <ul>
+                ${archiveProjects.map((project) => `
+                  <li><a href="${project.externalUrl}" target="_blank" rel="noreferrer"><strong>${project.title} ↗</strong><span>${project.category}</span></a></li>
+                `).join("")}
+              </ul>
+            </details>
+          ` : ""}
         </section>
         ${renderStats()}
         <div class="section-transition" aria-hidden="true">
@@ -1065,7 +1075,7 @@
             <span>01</span>
             <h1 id="background-title">Experience</h1>
           </div>
-          <p class="experience-intro">I’m a product designer with a background in architecture, software development and design education. I bring research, UX/UI design and AI-assisted building together—from understanding the problem to shipping the experience.</p>
+          <p class="experience-intro">I’m an AI product engineer with a background in architecture, software development and design education. I bring research, UX/UI design and AI-assisted building together—from understanding the problem to shipping the experience.</p>
           <p class="experience-hint"><span class="experience-hint-desktop">Hover to preview. Click to keep a role open.</span><span class="experience-hint-mobile">Tap a role to explore.</span></p>
           <div class="experience-explorer">
             ${background
@@ -1116,7 +1126,7 @@
             <h1 id="about-title">A designer.<br />An explorer.<br /><em>Always curious.</em></h1>
             <div class="about-intro-note">
               <img src="${assetUrl("assets/about/portrait.webp")}" width="500" height="500" alt="Portrait of Yichen Cao" />
-              <p>Hi, I’m Yichen — a product designer based in Melbourne. I started in architecture. These days, I turn research into digital experiences, and ideas into things people can use.</p>
+              <p>Hi, I’m Yichen — an AI product engineer based in Melbourne. I started in architecture. These days, I turn research into digital experiences, and ideas into things people can use.</p>
               <a class="text-link" href="#my-story">A few things that shaped me <span aria-hidden="true">↓</span></a>
             </div>
           </div>
@@ -1220,6 +1230,7 @@
         { label: "Role", value: project.roles },
         { label: "Context", value: project.client },
       ];
+    if (project.aiLens) metaItems.push({ label: "AI lens", value: project.aiLens });
 
     app.innerHTML = shell(`
       <main class="case-study${project.accent ? ` case-study-${project.accent}` : ""}">
