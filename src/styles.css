@@ -672,6 +672,11 @@ h2 {
   background: var(--panel);
 }
 
+/* Single-column phones: no waterfall to balance, so show each thumbnail uncropped. */
+@media (max-width: 600px) {
+  .project-card img { aspect-ratio: auto; height: auto; }
+}
+
 .project-visual {
   display: grid;
   width: 100%;
@@ -1176,7 +1181,7 @@ main.background-page {
   display: block;
   margin-bottom: 6px;
   font-family: Inter, ui-sans-serif, system-ui, sans-serif;
-  font-size: 10px;
+  font-size: 11px;
   text-transform: uppercase;
   letter-spacing: 0.1em;
   color: var(--soft-ink);
@@ -1742,7 +1747,7 @@ main.background-page {
 
 .meta-list div {
   display: grid;
-  grid-template-columns: 110px minmax(0, 1fr);
+  grid-template-columns: 128px minmax(0, 1fr);
   gap: 18px;
   min-height: 76px;
   padding: 18px 0;
@@ -1780,6 +1785,21 @@ dd {
 
 .hero-image {
   aspect-ratio: 16 / 9;
+}
+
+/* Relish's hero is a portrait collage: show it whole, centred, instead of slicing it to 16:9. */
+.case-study-relish .hero-image {
+  justify-self: center;
+  width: auto;
+  max-width: 100%;
+  max-height: min(720px, 80vh);
+  aspect-ratio: auto;
+  object-fit: contain;
+}
+
+/* Phones: a 16:9 box slices portrait heroes (e.g. Relish phone screens), so show them whole. */
+@media (max-width: 600px) {
+  .hero-image { aspect-ratio: auto; height: auto; }
 }
 
 .case-study-mlai .hero-image {
@@ -2524,6 +2544,11 @@ dd {
 @media (max-width: 540px) {
   .hero-connect-row { min-height: 112px; }
 
+  /* Small phones (320px): scale big headings so long words like "Recommendations" or "Inspection" never overflow. */
+  .section-heading h2 { font-size: min(38px, 9.5vw); }
+  .case-title h1 { font-size: min(54px, 12.5vw); }
+  .case-study-compact .case-title h1 { font-size: min(48px, 11.5vw); }
+
   .brand {
     display: flex;
     flex-direction: column;
@@ -2761,8 +2786,9 @@ dd {
 
 @media (max-width: 679px) {
   .testimonial-carousel {
-    margin-right: -28px;
-    padding-right: 28px;
+    /* Bleed to the screen edge by exactly the page gutter, so the page never scrolls sideways. */
+    margin-right: calc((100% - 100vw) / 2);
+    padding-right: calc((100vw - 100%) / 2);
     scroll-padding-left: 0;
     touch-action: pan-x pan-y;
     align-items: flex-start;
