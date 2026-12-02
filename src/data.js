@@ -15,7 +15,7 @@ window.PORTFOLIO_PROJECTS = [
     heroImage: "assets/mlai/founder-tools-thumbnail.webp",
     heroImageAlt: "MLAI Founder Tools website introducing monthly founder updates and investor networking",
     date: "2026",
-    roles: "Product Design Engineer",
+    roles: "Product Designer, AI Engineer",
     client: "MLAI",
     category: "Product · Startup · Ongoing",
     filters: ["Product", "Startup", "UX", "UI"],
@@ -28,7 +28,7 @@ window.PORTFOLIO_PROJECTS = [
     subtitle:
       "Helping founders build investor trust before they raise. A product story through three lenses: context, competitor and customer.",
     meta: [
-      { label: "Role", value: "Product Design Engineer" },
+      { label: "Role", value: "Product Designer, AI Engineer" },
       { label: "Timeline", value: "2026 · Ongoing" },
       { label: "Tools", value: "Claude Code, Codex, React, Github, Figma, Granola, Linear, Slack" },
       { label: "Impact", value: "Clearer investor updates, 80+ founders, 200+ updates, and a reusable workflow" },
@@ -154,7 +154,7 @@ window.PORTFOLIO_PROJECTS = [
     heroImageAlt: "MLAI Chat mobile home with community activities and bottom navigation",
     accent: "mlai-chat",
     date: "2026",
-    roles: "Product Design Engineer",
+    roles: "Product Designer, AI Engineer",
     client: "MLAI / Stone & Chalk",
     category: "Product · UX/UI",
     filters: ["Product", "Startup", "UX", "UI"],
@@ -163,7 +163,7 @@ window.PORTFOLIO_PROJECTS = [
     summary: "A reusable design system as Startup Pulse evolves into MLAI Chat.",
     subtitle: "Carrying the Startup Pulse experience into MLAI Chat, with a reusable design system across web, tablet and mobile.",
     meta: [
-      { label: "Role", value: "Product Design Engineer" },
+      { label: "Role", value: "Product Designer, AI Engineer" },
       { label: "Organisation", value: "MLAI / Stone & Chalk" },
       { label: "Focus", value: "Design systems · Responsive product design" },
     ],
@@ -713,6 +713,8 @@ window.PORTFOLIO_PROFILE = {
       items: ["Adobe Creative Suite", "A/B testing", "Prototyping", "Design systems", "Stitch"],
     },
   ],
+  // Calendly booking link for the footer CTA. Leave empty to fall back to email.
+  bookingUrl: "https://calendly.com/yc7102/30min",
   links: [
     { label: "Portfolio", url: "https://yichencao.com/" },
     { label: "GitHub", url: "https://github.com/yichehnc" },
@@ -736,7 +738,7 @@ window.PORTFOLIO_TOOLS = [
 window.PORTFOLIO_BACKGROUND = [
   {
     "period": "Feb 2026 – Present",
-    "title": "Product Design Engineer · MLAI / Stone & Chalk",
+    "title": "Product Designer, AI Engineer · MLAI / Stone & Chalk",
     "tools": ["Claude Code", "Codex", "Figma", "Linear", "GitHub", "Granola"],
     "body": "Built Startup Pulse (Vibe Raising), an AI-native startup database and founder update platform, from idea to MVP. I own the product roadmap and front-end experience, working with software developers, back-end and DevOps teams.",
     "highlights": [
@@ -768,7 +770,7 @@ window.PORTFOLIO_BACKGROUND = [
   },
   {
     "period": "Feb 2024 – Jul 2025",
-    "title": "Product Manager · Relish",
+    "title": "Founding Product Manager · Relish",
     "tools": ["Progressive web app", "Product backlog", "Scrum"],
     "body": "Led product work for a progressive web app exploring dining recommendations, from research to an MVP shown at Canva Demo Day.",
     "highlights": [
@@ -777,7 +779,7 @@ window.PORTFOLIO_BACKGROUND = [
     ]
   },
   {
-    "period": "Jan 2020 – Dec 2024",
+    "period": "Jan 2020 – Jan 2025",
     "title": "Design Academic · University of Melbourne",
     "tools": ["Design systems", "Computational design", "Prototyping"],
     "body": "Taught at the Melbourne School of Design, mentoring more than 3,000 students through design research, problem analysis and iterative prototyping.",

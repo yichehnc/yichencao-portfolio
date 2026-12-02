@@ -576,7 +576,7 @@
           <p class="footer-invitation">Good things start with a conversation.</p>
           ${!isProjectPage && !isBackgroundPage && !isResumePage ? `<img class="landing-doodle footer-doodle" src="${assetUrl("assets/illustrations/yichen-ux-flow.webp")}" width="448" height="448" alt="" aria-hidden="true" loading="lazy" decoding="async" draggable="false" />` : ""}
         </div>
-        <a class="footer-art-link" href="mailto:yichenc2017@gmail.com" aria-label="Let's chat — email Yichen Cao">
+        <a class="footer-art-link" ${profile.bookingUrl ? `href="${profile.bookingUrl}" target="_blank" rel="noreferrer" aria-label="Book a call with Yichen Cao on Calendly (opens in new tab)"` : `href="mailto:yichenc2017@gmail.com" target="_blank" rel="noreferrer" aria-label="Let's chat — email Yichen Cao"`}>
           <svg class="footer-wordmark" viewBox="0 0 1200 360" aria-hidden="true" focusable="false">
             <defs>
               <filter id="footer-pencil" x="-5%" y="-10%" width="110%" height="120%">
@@ -608,14 +608,14 @@
               </g>
             </g>
           </svg>
-          <span class="footer-cursor-tab">Let's chat <span aria-hidden="true">↗</span></span>
+          <span class="footer-cursor-tab">${profile.bookingUrl ? "Book a call" : "Let's chat"} <span aria-hidden="true">↗</span></span>
         </a>
         <nav class="footer-links" aria-label="Find me online">
           <span class="footer-links-heading">Find me online</span>
-          ${(profile.links || []).map((link) => `<a href="${link.url}"${link.url.startsWith("mailto:") ? "" : ' target="_blank" rel="noreferrer"'}>${footerLinkIcon(link.label)}${link.label}<span aria-hidden="true">↗</span></a>`).join("")}
+          ${(profile.links || []).map((link) => `<a href="${link.url}" target="_blank" rel="noreferrer">${footerLinkIcon(link.label)}${link.label}<span aria-hidden="true">↗</span></a>`).join("")}
         </nav>
         <div class="footer-meta">
-          <a href="${homeHref()}">Yichen Cao</a>
+          <a href="${homeHref()}" target="_blank" rel="noreferrer">Yichen Cao</a>
           <p>© 2026 · Made with curiosity.</p>
         </div>
       </footer>
@@ -1140,9 +1140,7 @@
             </figure>
             <article class="mood-note mood-compass">
               <span class="note-index">A small introduction</span>
-              <p>Drawn to<br />good questions.<br /><em>And the long way round.</em></p>
-              <svg viewBox="0 0 80 80" aria-hidden="true"><path d="M40 6V74M6 40H74M17 17L63 63M17 63L63 17" fill="none" stroke="currentColor" stroke-width="1.5" /><circle cx="40" cy="40" r="22" fill="white" stroke="currentColor" /><path d="M48 23L43 43L23 49L37 37Z" fill="currentColor" /></svg>
-            </article>
+              <p>Drawn to<br />good questions.<br /><em>And the long way round.</em></p>            </article>
             <article class="mood-note mood-transition">
               <span class="note-index">Same curiosity, new medium</span>
               <p>Spaces <span aria-hidden="true">↗</span><br />Interfaces</p>
@@ -1172,9 +1170,9 @@
         <section class="about-story" id="my-story" aria-labelledby="story-title">
           <div class="about-story-heading"><p class="about-eyebrow">The connecting thread</p><h2 id="story-title">Different scales.<br />The same care.</h2></div>
           <div class="about-chapters">
-            <article><span class="note-index">01 / Spaces & people</span><h3>I learned to look closely.</h3><p>Architecture taught me to consider both the whole system and the smallest detail. I studied Design and Architecture at the University of Melbourne, completing my Master of Architecture with First Class Honours. In the studio, an idea had to be explored, tested and explained — not just look good on a page.</p><p>Teaching design from 2020 to 2024 strengthened that habit. Helping students work through complex ideas taught me to listen, ask clearer questions and make room for different ways of thinking.</p></article>
+            <article><span class="note-index">01 / Spaces & people</span><h3>I learned to look closely.</h3><p>Architecture taught me to consider both the whole system and the smallest detail. I studied Design and Architecture at the University of Melbourne, completing my Master of Architecture with First Class Honours. In the studio, an idea had to be explored, tested and explained — not just look good on a page.</p><p>Teaching design from 2020 to 2025 strengthened that habit. Helping students work through complex ideas taught me to listen, ask clearer questions and make room for different ways of thinking.</p></article>
             <article><span class="note-index">02 / From plans to prototypes</span><h3>I wanted to build the experience, too.</h3><p>That curiosity led me to software engineering at Holberton School Australia, then UX/UI design through RMIT Online. Code gave me a way to make ideas tangible; UX gave me a way to test them with the people they were for.</p><p>Since then, I’ve worked on dining recommendations with Relish, clinician workflows at Support Sorted, and research and accessibility design for CareVo. At MLAI, I bring research, product design and AI-assisted building together on Startup Pulse.</p></article>
-            <article><span class="note-index">03 / Beyond the screen</span><h3>I make room for the outdoors.</h3><p>I love hiking: a winding trail, a wide sky, and a reason to slow down and notice what’s around me. It’s a different kind of exploration from design, but one I make time for.</p><p>Whether I’m working through a prototype or heading out for a walk, I like staying curious. There’s usually something worth noticing along the way.</p></article>
+            <article><span class="note-index">03 / Beyond the screen</span><h3>I make room for the outdoors.</h3><p>I love hiking: a winding trail, a wide sky, and a reason to slow down and notice what’s around me. It’s a different kind of exploration from design, but one I make time for.</p><p>Whether I’m working through a prototype or heading out for a walk, I like staying curious.</p></article>
           </div>
         </section>
         <section class="about-section about-practice section-shell" aria-labelledby="practice-title">

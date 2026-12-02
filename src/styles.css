@@ -1285,7 +1285,7 @@ main.background-page {
 }
 
 .mood-signoff img {
-  width: 120px;
+  width: 156px;
   height: auto;
 }
 
@@ -1353,7 +1353,7 @@ main.background-page {
   .mood-note svg { width: 52px; height: 52px; }
   .mood-still-life { width: 85%; justify-self: center; }
   .mood-signoff { gap: 8px; font-size: 16px; }
-  .mood-signoff img { width: 96px; }
+  .mood-signoff img { width: 124px; }
   .about-story { padding: 56px 0; }
 }
 

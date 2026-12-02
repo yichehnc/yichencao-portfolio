@@ -4,7 +4,7 @@ Experience timeline for Yichen Cao.
 
 
 
-## Product Design Engineer · MLAI / Stone & Chalk
+## Product Designer, AI Engineer · MLAI / Stone & Chalk
 
 Feb 2026 – Present
 
@@ -33,7 +33,7 @@ Worked on clinician workflows at a HealthTech startup backed by the Melbourne Ac
 - Conducted clinician interviews, usability sessions and competitor analysis to uncover pain points and inform feature priorities.
 - Collaborated on onboarding improvements and turned feedback into actionable design recommendations.
 
-## Product Manager · Relish
+## Founding Product Manager · Relish
 
 Feb 2024 – Jul 2025
 
@@ -44,7 +44,7 @@ Led product work for a progressive web app exploring dining recommendations, fro
 
 ## Design Academic · University of Melbourne
 
-Jan 2020 – Dec 2024
+Jan 2020 – Jan 2025
 
 Taught at the Melbourne School of Design, mentoring more than 3,000 students through design research, problem analysis and iterative prototyping.
 
